@@ -7,17 +7,17 @@
 DCD FC는 ArduPilot 호환 부트로더를 기록하여 출고합니다. 일반 업데이트에는 DCD-FC용 `.apj` 파일을 사용하며 DFU 진입이나 ST-Link는 필요하지 않습니다. FURE·IORE는 각각 FMU·IO 리셋 버튼입니다.
 
 1. 기존 파라미터를 저장하고 프로펠러를 제거합니다.
-2. [개발 펌웨어 APJ · f283ff97](firmware/DCD_FC_ArduCopter_f283ff97.apj)를 다운로드합니다.
+2. [공식 DCD-FC Copter APJ](https://firmware.ardupilot.org/Copter/latest/DCD-FC/arducopter.apj)를 다운로드합니다. 다른 기종은 해당 DCD-FC 빌드를 선택하세요: [Plane](https://firmware.ardupilot.org/Plane/latest/DCD-FC/) · [Rover](https://firmware.ardupilot.org/Rover/latest/DCD-FC/) · [Sub](https://firmware.ardupilot.org/Sub/latest/DCD-FC/).
 3. USB를 연결하고 Mission Planner의 **Load custom firmware**에서 APJ를 선택합니다. 보드 ID 검사를 강제로 우회하지 마세요.
 4. 재부팅한 뒤 통신·센서·수신기 입력·출력 설정을 확인합니다.
 
-현재 다운로드는 ArduCopter 4.8.0-dev, 보드 ID 1413입니다. 보드 지원은 병합됐으며, 2026년 11월 25일 확인 시 공식 다운로드 빌드는 아직 게시되지 않았습니다. 이후 배포는 [공식 펌웨어 서버](https://firmware.ardupilot.org)에서 확인할 수 있습니다. 저장된 파라미터는 펌웨어 기본값보다 우선합니다.
+2026년 12월 3일 기준 공식 Copter 다운로드는 **4.8.0-dev**, 보드 ID **1413**입니다. DCD-FC용 Copter 정식판·베타판은 아직 게시되지 않았습니다. [최신 빌드 폴더](https://firmware.ardupilot.org/Copter/latest/DCD-FC/)에서 버전과 소스 커밋을 확인할 수 있으며, 파일은 계속 갱신됩니다. 이전 `f283ff97`의 실물 시험 결과를 새 이미지의 시험 결과로 간주하지 마세요. 저장된 파라미터는 펌웨어 기본값보다 우선합니다.
 
 호환되는 순정 IO 부트로더는 유지합니다. 순정 일반·DShot IO 응용 펌웨어는 FMU 펌웨어에 포함되어 있으며, `BRD_IO_ENABLE=1`로 재부팅하면 IO 펌웨어 확인·갱신을 허용합니다.
 
 ## DCD-FC 펌웨어 직접 빌드
 
-공식 DCD-FC 다운로드가 게시되기 전에도 ArduCopter를 직접 빌드할 수 있습니다. 아래 절차는 공식 ArduPilot 저장소의 [DCD-FC 병합 커밋](https://github.com/ArduPilot/ardupilot/commit/68b1a73ef2bd0356c1d3b399e5b2d2eafffe73ff)을 사용합니다. 결과물은 공식 소스를 직접 빌드한 개발판이며 공식 정식판이 아닙니다. 기존 `f283ff97` 다운로드와도 소스 버전이 다릅니다.
+공식 다운로드 외에 ArduCopter를 소스에서 직접 빌드할 수도 있습니다. 아래 절차는 공식 ArduPilot 저장소의 [DCD-FC 병합 커밋](https://github.com/ArduPilot/ardupilot/commit/68b1a73ef2bd0356c1d3b399e5b2d2eafffe73ff)을 사용합니다. 결과물은 공식 소스를 직접 빌드한 개발판이며 공식 정식판이 아닙니다. 아래 소스는 병합 커밋으로 고정되어 있어 계속 갱신되는 공식 `latest` 빌드와 다를 수 있으며, 이전 `f283ff97` 다운로드와도 소스 버전이 다릅니다.
 
 ### 1. Ubuntu 준비와 소스 다운로드
 

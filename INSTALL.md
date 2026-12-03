@@ -7,17 +7,17 @@
 DCD FC ships with an ArduPilot-compatible bootloader. A normal update uses a DCD-FC `.apj` file; DFU and ST-Link are not required. FURE and IORE reset the FMU and IO processors.
 
 1. Save your parameters and remove propellers.
-2. Download the [development APJ · f283ff97](firmware/DCD_FC_ArduCopter_f283ff97.apj).
+2. Download the [official DCD-FC Copter APJ](https://firmware.ardupilot.org/Copter/latest/DCD-FC/arducopter.apj). For another vehicle, select its DCD-FC build: [Plane](https://firmware.ardupilot.org/Plane/latest/DCD-FC/) · [Rover](https://firmware.ardupilot.org/Rover/latest/DCD-FC/) · [Sub](https://firmware.ardupilot.org/Sub/latest/DCD-FC/).
 3. Connect USB and use Mission Planner's **Load custom firmware** to select the APJ. Do not bypass board-ID checks.
 4. Reboot and check communication, sensors, receiver input and output configuration before use.
 
-The current download is ArduCopter 4.8.0-dev, board ID 1413. DCD-FC support is merged, but official downloadable builds were not available when checked on 25 November 2026. See the [official firmware server](https://firmware.ardupilot.org) for later releases. Saved parameters take precedence over firmware defaults.
+As of 3 December 2026, the official Copter download is **4.8.0-dev**, board ID **1413**. DCD-FC Copter stable and beta downloads are not yet listed. The [latest build directory](https://firmware.ardupilot.org/Copter/latest/DCD-FC/) includes version and source-commit information; its files change over time. Previous bench results for `f283ff97` do not establish testing of these newer images. Saved parameters take precedence over firmware defaults.
 
 Keep the compatible stock IO bootloader. The FMU firmware contains the stock standard/DShot IO applications; `BRD_IO_ENABLE=1` allows IO firmware checking and updates after reboot.
 
 ## Build DCD-FC firmware from source
 
-You can build ArduCopter before official DCD-FC downloads are published. This procedure uses the official ArduPilot repository at the [DCD-FC merge commit](https://github.com/ArduPilot/ardupilot/commit/68b1a73ef2bd0356c1d3b399e5b2d2eafffe73ff). It produces a locally built development firmware, not an official stable release. Its source revision differs from the existing `f283ff97` download.
+You can also build ArduCopter directly from source. This procedure uses the official ArduPilot repository at the [DCD-FC merge commit](https://github.com/ArduPilot/ardupilot/commit/68b1a73ef2bd0356c1d3b399e5b2d2eafffe73ff). It produces a locally built development firmware, not an official stable release. The source is pinned to the merge commit, not the changing official `latest` build. Its source revision also differs from the previous `f283ff97` download.
 
 ### 1. Prepare Ubuntu and get the source
 

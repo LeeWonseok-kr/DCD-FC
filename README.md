@@ -11,11 +11,13 @@ DCD FC is a flight controller with integrated power distribution from Corp.DCLAS
 | Resource | Link |
 | --- | --- |
 | User manuals · REV8 | [English PDF](DCD_FC_Manual_EN_REV8.pdf) · [한국어 PDF](DCD_FC_Manual_KO_REV8.pdf) |
-| Development firmware · ArduCopter 4.8.0-dev | [Download APJ · f283ff97](firmware/DCD_FC_ArduCopter_f283ff97.apj) |
+| Official development firmware · ArduCopter | [Download APJ](https://firmware.ardupilot.org/Copter/latest/DCD-FC/arducopter.apj) · [Build details](https://firmware.ardupilot.org/Copter/latest/DCD-FC/) |
+| Other official development firmware | [Plane](https://firmware.ardupilot.org/Plane/latest/DCD-FC/) · [Rover](https://firmware.ardupilot.org/Rover/latest/DCD-FC/) · [Sub](https://firmware.ardupilot.org/Sub/latest/DCD-FC/) |
+| Previous development build | [APJ · f283ff97](firmware/DCD_FC_ArduCopter_f283ff97.apj) · [Test record](docs/TESTING.md) |
 | Firmware installation | [English](INSTALL.md) · [한국어](INSTALL_KO.md) |
 | Connections, LEDs and configuration | [English](docs/REFERENCE_EN.md) · [한국어](docs/REFERENCE_KO.md) |
 
-DCD-FC support was merged into ArduPilot on **24 November 2026** ([#34796](https://github.com/ArduPilot/ardupilot/pull/34796)). As of 25 November 2026, DCD-FC downloads are not yet listed on the [official firmware server](https://firmware.ardupilot.org). The APJ above is our existing development build, not an official stable release.
+DCD-FC support was merged into ArduPilot on **24 November 2026** ([#34796](https://github.com/ArduPilot/ardupilot/pull/34796)). Official DCD-FC development builds are now available. As of **3 December 2026**, Copter is **4.8.0-dev**; no DCD-FC Copter stable or beta download is listed. The `latest` links update over time and are not stable releases. The previous `f283ff97` file and its test record are retained separately.
 
 ## Features
 

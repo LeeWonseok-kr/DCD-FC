@@ -11,11 +11,13 @@ DCD FC는 Corp.DCLASS의 전원 분배 일체형 비행제어기입니다. 비�
 | 자료 | 링크 |
 | --- | --- |
 | 사용 매뉴얼 · REV8 | [한글 PDF](DCD_FC_Manual_KO_REV8.pdf) · [English PDF](DCD_FC_Manual_EN_REV8.pdf) |
-| 개발 펌웨어 · ArduCopter 4.8.0-dev | [APJ 다운로드 · f283ff97](firmware/DCD_FC_ArduCopter_f283ff97.apj) |
+| 공식 개발 펌웨어 · ArduCopter | [APJ 다운로드](https://firmware.ardupilot.org/Copter/latest/DCD-FC/arducopter.apj) · [빌드 정보](https://firmware.ardupilot.org/Copter/latest/DCD-FC/) |
+| 다른 기종의 공식 개발 펌웨어 | [Plane](https://firmware.ardupilot.org/Plane/latest/DCD-FC/) · [Rover](https://firmware.ardupilot.org/Rover/latest/DCD-FC/) · [Sub](https://firmware.ardupilot.org/Sub/latest/DCD-FC/) |
+| 이전 개발 빌드 | [APJ · f283ff97](firmware/DCD_FC_ArduCopter_f283ff97.apj) · [시험 기록](docs/TESTING_KO.md) |
 | 펌웨어 설치 | [한글](INSTALL_KO.md) · [English](INSTALL.md) |
 | 포트·LED·설정 안내 | [한글](docs/REFERENCE_KO.md) · [English](docs/REFERENCE_EN.md) |
 
-DCD-FC 보드 지원은 **2026년 11월 24일 ArduPilot에 병합**되었습니다([#34796](https://github.com/ArduPilot/ardupilot/pull/34796)). 2026년 11월 25일 기준 [공식 펌웨어 서버](https://firmware.ardupilot.org)에 DCD-FC 다운로드는 아직 게시되지 않았습니다. 위 APJ는 기존 개발 빌드이며 공식 정식판이 아닙니다.
+DCD-FC 보드 지원은 **2026년 11월 24일 ArduPilot에 병합**되었습니다([#34796](https://github.com/ArduPilot/ardupilot/pull/34796)). 공식 DCD-FC 개발판을 다운로드할 수 있습니다. **2026년 12월 3일** 기준 Copter는 **4.8.0-dev**이며 DCD-FC용 Copter 정식판·베타판은 아직 게시되지 않았습니다. `latest` 링크의 파일은 갱신되며 정식 안정판이 아닙니다. 이전 `f283ff97` 파일과 해당 시험 기록은 별도로 보존합니다.
 
 ## 주요 특징
 
